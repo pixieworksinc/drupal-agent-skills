@@ -44,3 +44,7 @@ The links point to the same Markdown file in your checkout. To update, review up
 ## Using the skill on a Drupal project
 
 The contributor verifies the proposed change, runs the relevant tests, and takes responsibility for what they submit. Follow the target project's instructions and Drupal's policies on [AI-assisted contributions](https://www.drupal.org/docs/develop/issues/issue-procedures-and-etiquette/policy-on-the-use-of-ai-when-contributing-to-drupal) and [automated access](https://www.drupal.org/drupalorg/docs/apis/use-of-automation-tools-including-ai). You can use the skill with a local checkout and submit the contribution yourself.
+
+## License
+
+This repository, including the skill and its documentation, is licensed under the [BSD 3-Clause License](LICENSE).
