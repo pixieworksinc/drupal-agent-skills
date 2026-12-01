@@ -1,6 +1,7 @@
 ---
 name: drupal-contribution-workflow
 description: Prepare a Drupal.org contribution from an issue or GitLab work item through a shared issue fork, tests, and merge request. Guide independent review and maintainer handoff or explicitly approved merge and closeout. Use for upstream contributions; releases are outside scope.
+license: BSD-3-Clause
 ---
 
 # Drupal contribution workflow
